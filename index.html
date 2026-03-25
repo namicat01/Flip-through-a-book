@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset=utf-8 />
+<link rel="stylesheet" href="css/jquery.jscrollpane.custom.css">
+<link rel="stylesheet" href="css/bookblock.css">
+<link rel="stylesheet" href="css/custom.css">
+<link rel="stylesheet" href="css/test.css">
+<title>ページめくりアニメーション</title>
+</head>
+<body>
+
+    <div class="menu-panel">
+      <h3>目次</h3>
+      <ul id="menu-toc" class="menu-toc">
+        <li class="menu-toc-current"><a href="#item1">page1</a></li>
+        <li><a href="#item2">page2</a></li>
+        <li><a href="#item3">page3</a></li>
+      </ul>
+    </div>
+
+    <div class="bb-custom-wrapper">
+
+      <div id="bb-bookblock" class="bb-bookblock">
+
+        <div class="bb-item" id="item1">
+          <div class="content">
+            <div class="scroller">
+              <h2>まじょとこおりのフルート</h2>
+              <p>とおいむかしのはなしです。<br>
+                 "まじょ"とよばれるひとがいました。
+              </p>
+            </div>
+          </div> <!-- /content -->
+        </div> <!-- / /bb-item(ここまでで1ページ分のひとまとまり) -->
+
+        <div class="bb-item" id="item2">
+          <div class="content">
+            <div class="scroller">
+              <h2>まじょとおうじさま</h2>
+              <p>まじょとよばれるひとは、おうじさまとなかよしでした。</p>
+            </div>
+          </div>
+        </div>
+        <div class="bb-item" id="item3">
+          <div class="content">
+            <div class="scroller">
+              <h2>まじょのたから</h2>
+              <p>まじょにはいのちのつぎにたいせつなものがあります。</p>
+            </div>
+          </div>
+        </div>
+        <div class="bb-item" id="item4">
+          <div class="content">
+            <div class="scroller">
+              <h2>きせきのまほう</h2>
+              <p>みんなのためにまじょはこおりのフルートでおんがくをかなでます。<br>
+                 おとにまほうのちからをのせてくににきせきをおこすつもりです。</p>
+            </div>
+          </div>
+        </div>
+      </div> <!-- /bb-bookblock -->
+
+      <nav>
+        <a id="bb-nav-prev" href="#">←</a>
+        <a id="bb-nav-next" href="#">→</a>
+      </nav>
+
+      <span id="tblcontents" class="menu-button">目次</span>
+
+    </div><!-- /bb-custom-wrapper -->
+
+  </div><!-- /container -->
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/modernizr.custom.79639.js"></script>
+    <script src="js/jquery.mousewheel.js"></script>
+    <script src="js/jquery.jscrollpane.min.js"></script>
+    <script src="js/jquerypp.custom.js"></script>
+    <script src="js/jquery.bookblock.js"></script>
+    <script src="js/page.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+  
+        $(function(){
+          // 
+          init();
+        });
+        
+    </script>
+    
+</body>
+</html>
